@@ -2,6 +2,8 @@
 * [F# match expression](http://fsharpforfunandprofit.com/posts/match-expression/)
 * [F# troubleshooting guide](http://fsharpforfunandprofit.com/troubleshooting-fsharp/)
 
+* [Exercises](https://github.com/tpkelly/Fsharp-training)
+
 # Unit testing
 
 ## References required
