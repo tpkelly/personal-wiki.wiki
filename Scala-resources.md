@@ -3,6 +3,6 @@
 
 ## Monad Laws
 
-* Associativity: (m flatMap f) flatMap g == m flatMap (x => f(x) flatMap g)
-* Left Unit: unit(x) flatMap f == f(x)
-* Right unit: m flatMap unit == m
+* Associativity: ```(m flatMap f) flatMap g == m flatMap (x => f(x) flatMap g)```
+* Left Unit: ```unit(x) flatMap f == f(x)```
+* Right unit: ```m flatMap unit == m```
