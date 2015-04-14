@@ -20,4 +20,4 @@
 ## Triple Triad
 * [Guide to all NPCs](http://www.reddit.com/r/ffxiv/comments/2xmutr/triple_triad_npc_conquest_the_road_to_squall/)
 * [Card list](http://ffxiv.consolegameswiki.com/wiki/Triple_Triad_Cards)
-* [NPC list](http://ffxiv.consolegameswiki.com/wiki/Triple_Triad_NPCs]
+* [NPC list](http://ffxiv.consolegameswiki.com/wiki/Triple_Triad_NPCs)
