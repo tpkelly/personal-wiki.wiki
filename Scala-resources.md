@@ -1,1 +1,2 @@
-[Coursera page: Principles of Reactive Programming](https://www.coursera.org/course/reactive?from_restricted_preview=1&course_id=974748&r=https%3A%2F%2Fclass.coursera.org%2Freactive-002%2Fclass)
+[Coursera page: Intro to Scala](https://class.coursera.org/progfun-005/assignment)
+[Coursera page: Principles of Reactive Programming](https://www.coursera.org/course/reactive)
