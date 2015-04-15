@@ -6,6 +6,7 @@ Keeping a list of wiki-like things!
 * Scala coursework
 * Testing VoteOn dev site for production release
 * Check out Steven's code to review manually
+* Investigate Azure admins (See Nic email 15 Apr 6:56am)
 
 # Retrospective points
 * Rules of Engagement for context switching
