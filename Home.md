@@ -5,7 +5,6 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 
 # Retrospective points
-* Good level of user testing
 * Rules of Engagement for context switching
 * UX Friction: Needs a solution fast
 
