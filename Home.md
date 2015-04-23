@@ -5,6 +5,7 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 * Write up formal "Definition of Done" for VoteOn
 * Talk to David Pentney about Actitime
+* Chase up RE: Jason's phone + headset
 
 # Retrospective points
 * Rules of Engagement for context switching
