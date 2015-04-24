@@ -6,6 +6,7 @@ Keeping a list of wiki-like things!
 * Write up formal "Definition of Done" for VoteOn
 * Talk to David Pentney about Actitime
 * Chase up RE: Jason's phone + headset
+* Look into Housing-specific ISA (gov. supplemented)
 
 # Retrospective points
 * Rules of Engagement for context switching
