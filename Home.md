@@ -7,6 +7,7 @@ Keeping a list of wiki-like things!
 * Talk to David Pentney about Actitime
 * Chase up RE: Jason's phone + headset
 * Look into Housing-specific ISA (gov. supplemented)
+* Review Protractor
 
 # Retrospective points
 * Rules of Engagement for context switching
