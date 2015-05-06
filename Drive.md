@@ -7,7 +7,7 @@
 * [Dreyfus Model](http://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition)
 * Autonomy, Mastery, Purpose (meaning, "client delight")
  * mastery - people are at different levels and that is ok. Mentors that help but don't meddle. Respect that you can learn from other people.
- * autonomy - want to be able to fail fast and fail safe. Autonomy as a team as well as individuals.
+ * autonomy - want to be able to fail fast and fail safe. Autonomy as a team as well as individuals. I & X type personality. Agile process introduced to X types leaves them confused
 
 # Case Studies
 * Taking a pool of 120 people arriving at a clinic to give blood in Sweden, split into 3 groups
