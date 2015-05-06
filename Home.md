@@ -7,7 +7,7 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Review Protractor
 * Meeting room meetings
-* Poster for soft skills
+* Poster for soft skills (mountain of mastery, paths of autonomy, vehicles of purpose)
 
 # Retrospective points
 * Rules of Engagement for context switching
