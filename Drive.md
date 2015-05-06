@@ -6,6 +6,8 @@
 * Limitations can crush creativity
 * [Dreyfus Model](http://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition)
 * Autonomy, Mastery, Purpose (meaning, "client delight")
+ * mastery - people are at different levels and that is ok. Mentors that help but don't meddle. Respect that you can learn from other people.
+ * autonomy - want to be able to fail fast and fail safe. Autonomy as a team as well as individuals.
 
 # Case Studies
 * Taking a pool of 120 people arriving at a clinic to give blood in Sweden, split into 3 groups
@@ -20,3 +22,4 @@ Groups 1 & 3 had approx 50% going through with giving blood, but group 2 only ha
 Experts use intuition a lot to do their job, but new pilots do not have that intuition so need more guidelines to follow to learn from.
 
 Case study: Elon Musk
+ROWE
