@@ -8,9 +8,9 @@
 
 # Case Studies
 * Taking a pool of 120 people arriving at a clinic to give blood in Sweden, split into 3 groups
-** Group 1: Control group
-** Group 2: Offered money for their donation
-** Group 3: Offered money, but offered chance to donate to charity
+* * Group 1: Control group
+* * Group 2: Offered money for their donation
+* * Group 3: Offered money, but offered chance to donate to charity
 
 Groups 1 & 3 had approx 50% going through with giving blood, but group 2 only had 30% - Giving blood was altruistic, but taking money for it was not. Charity giving was also altruistic so aligned well.
 
