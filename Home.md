@@ -5,7 +5,6 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 * Write up formal "Definition of Done" for VoteOn
 * Look into Housing-specific ISA (gov. supplemented)
-* Review Protractor
 * Meeting room meetings
 * Poster for soft skills (mountain of mastery, paths of autonomy, vehicles of purpose)
 
