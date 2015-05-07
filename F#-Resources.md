@@ -1,6 +1,7 @@
 * [Try F# tutorials](http://www.tryfsharp.org/Learn/getting-started)
 * [F# match expression](http://fsharpforfunandprofit.com/posts/match-expression/)
 * [F# troubleshooting guide](http://fsharpforfunandprofit.com/troubleshooting-fsharp/)
+* [Thinking Functionally](http://fsharpforfunandprofit.com/series/thinking-functionally.html)
 
 * [Exercises](https://github.com/tpkelly/Fsharp-training)
 
