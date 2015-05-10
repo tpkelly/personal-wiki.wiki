@@ -6,7 +6,7 @@ Keeping a list of wiki-like things!
 * Write up formal "Definition of Done" for VoteOn
 * Look into Housing-specific ISA (gov. supplemented)
 * Meeting room meetings
-* Poster for soft skills (mountain of mastery, paths of autonomy, vehicles of purpose)
+* update the werewolf app
 
 # Retrospective points
 * Rules of Engagement for context switching
