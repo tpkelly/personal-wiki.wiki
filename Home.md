@@ -6,7 +6,8 @@ Keeping a list of wiki-like things!
 * Write up formal "Definition of Done" for VoteOn
 * Look into Housing-specific ISA (gov. supplemented)
 * Meeting room meetings
-* update the werewolf app
+* Update the werewolf app
+* Neurofen and Paracetamol
 
 # Retrospective points
 * Rules of Engagement for context switching
