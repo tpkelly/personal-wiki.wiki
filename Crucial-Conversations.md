@@ -1,6 +1,10 @@
 # Key Points
 
-* crucial conversations take opposing opinions, high stakes and strong emotions
+* Crucial conversations take opposing opinions, high stakes and strong emotions
+* Crucial conversations let you avoid the "Fool's Choice" (speak up and make an enemy, or remain silent and accept a bad outcome)
+* When presented with more information, people will tend towards the smarter decision; don't withhold information if you think it is missing and crucial
+* People involved in discussions are committed to the result. People who do not or cannot get involved are rarely committed to the final decision
+* "He that complies against his will is of his own opinion still" - Samuel Butler
 
 # Case Studies
 
