@@ -9,6 +9,7 @@ Keeping a list of wiki-like things!
 * Update the werewolf app
 * Neurofen and Paracetamol
 * poll for WW roles
+* alpha wolf + jester and madmen
 
 # Hall of Fame
 * Aleta as jester (fake clairvoyant)
