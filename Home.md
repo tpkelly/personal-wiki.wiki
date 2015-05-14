@@ -10,6 +10,12 @@ Keeping a list of wiki-like things!
 * Neurofen and Paracetamol
 * poll for WW roles
 
+# Hall of Fame
+* Aleta as jester (fake clairvoyant)
+* Mark as madman engineering the final vote with Wolves
+* Matt as wolf pup (vampire hunter)
+* Chris as seducer vs 2x minion
+
 # Retrospective points
 * Rules of Engagement for context switching
 * UX Friction: Needs a solution fast
