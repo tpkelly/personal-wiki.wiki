@@ -8,6 +8,7 @@ Keeping a list of wiki-like things!
 * Meeting room meetings
 * Update the werewolf app
 * Neurofen and Paracetamol
+* poll for WW roles
 
 # Retrospective points
 * Rules of Engagement for context switching
