@@ -9,6 +9,7 @@ Keeping a list of wiki-like things!
 * Update the werewolf app
 * Neurofen and Paracetamol
 * alpha wolf, pack wolf, clairvoyant, hermit, seducer, vampire. All other roles madman or jester
+* Scala coursework
 
 # Hall of Fame
 * Aleta as jester (fake clairvoyant)
