@@ -8,7 +8,6 @@ Keeping a list of wiki-like things!
 * Meeting room meetings
 * Update the werewolf app
 * Neurofen and Paracetamol
-* poll for WW roles
 * alpha wolf, pack wolf, clairvoyant, hermit, seducer, vampire. All other roles madman or jester
 
 # Hall of Fame
