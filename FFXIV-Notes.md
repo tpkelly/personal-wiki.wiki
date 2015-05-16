@@ -22,7 +22,7 @@
 * [Card list](http://ffxiv.consolegameswiki.com/wiki/Triple_Triad_Cards)
 * [NPC list](http://ffxiv.consolegameswiki.com/wiki/Triple_Triad_NPCs)
 
-Manderville Tournament of Champions: Plus + All Open => Lightning
-Spinner's Pull: Random + Three Open => Cecil Havery
-?: ? + Same => Firion
-?: ? => Tidus
+* Manderville Tournament of Champions: Plus + All Open => Lightning
+* Spinner's Pull: Random + Three Open => Cecil Havery
+* ?: ? + Same => Firion
+* ?: ? => Tidus
