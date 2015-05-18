@@ -7,7 +7,7 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Meeting room meetings
 * Update the werewolf app
-* Alpha wolf, pack wolf, clairvoyant, hermit, seducer, vampire. All other roles madman or jester
+* Alpha wolf, pack wolf, clairvoyant, hermit, bard, vampire. All other roles madman or jester
 * Scala coursework
 * Claim on insurance for Troub
 
