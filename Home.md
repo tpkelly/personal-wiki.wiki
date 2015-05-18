@@ -12,10 +12,10 @@ Keeping a list of wiki-like things!
 * Claim on insurance for Troub
 
 # Hall of Fame
-* Aleta as jester (fake clairvoyant)
-* Mark as madman engineering the final vote with Wolves
-* Matt as wolf pup (vampire hunter)
-* Chris as seducer vs 2x minion
+* Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
+* Mark: Announces from the beginning to be the Madman, plays to cause chaos, engineers final ballot so he is the only one with a vote, then makes a deal with the wolves to kill the last members. Wolves agree, then don't kill the madman.
+* Matt: Wolf pup pretending to be a Vampire Hunter knowing no Vampire in play.
+* Chris: Seducer vs Minion (Monk) vs Minion (Sinner) vs Pack wolf vs Vampire Hunter; down to 1-v-1 with Chris being the only one able to vote
 
 # Retrospective points
 * Rules of Engagement for context switching
