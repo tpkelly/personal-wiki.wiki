@@ -24,5 +24,5 @@
 
 * Manderville Tournament of Champions: Plus + All Open => Lightning
 * Spinner's Pull: Random + Three Open => Cecil Havery
-* ?: ? + Same => Firion
-* ?: Roulette + ? => Tidus
+* The Durai Memorial: Order + Same => Firion
+* Rowena's Cup: Roulette + ? => Tidus
