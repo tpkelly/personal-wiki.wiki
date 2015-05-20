@@ -23,7 +23,22 @@
  * Labelling: Categorising something so that it can be dismissed or stereotyped
  * Attacking: Belittling or threatening to squash opposition
 * Monitor your own impact on the safety of the conversation
-* Mutual purpose is crucial - do others believe I care about their goals, and do they trust my motives?
+* Mutual purpose is crucial to get the conversation started - do others believe I care about their goals, and do they trust my motives?
+* Mutual respect is crucial for continuing the conversation - when respect is lost, people become emotionally charged and begin defending dignity
+ * Try to focus on how you are similar, not how you differ
+ * Apologise, Contrast, and find a Mutual purpose
+ * Apologies must be sincere and accompanied by a change of heart.
+ * Watch if the apology was sufficient or if more is required.
+ * Contrast by addressing comcerns that you don't respect them/have malicious purpose, and that you do respect them while clarifying your purpose
+ * _Contrasting is not apologising_
+* CRIB: Commit to seek mutual purpose, Recognise the purpose behind the strategy, Invent a mutual purpose and Brainstorm new strategies
+ * Commit: agree to stay in the conversation until a mutual solution is found
+ * "it seems like we're both trying to force our views on each other. I commit to stay in this discussion until we have a solution which satisfies both of us"
+ * Recognise: Ask why the others want their recommendation
+ * Invent: if the goals of each side are at odds, invent a new purpose which is more meaningful or rewarding to both sides
+ * Brainstorm: Use the mutual purpose and find strategies which meet everybody's needs
+ 
+
 
 
 
