@@ -12,6 +12,7 @@
  * "What do I _really_ want here? How would I act if that was what I wanted?"
 * Watch for the moment a conversation becomes crucial, signs people don't feel safe (silence/aggression) and your own "style under stress"
 * Style can be physical (stomach clenching, dry eyes), emotional (fear, anger) or behavioural (raised voice, pointed finger)
+* When people don't feel safe, the pool of information changes. People either withhold their ideas, or try to force them in.
 
 # Case Studies
 
