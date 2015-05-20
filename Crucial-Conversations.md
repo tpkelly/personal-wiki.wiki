@@ -13,6 +13,7 @@
 * Watch for the moment a conversation becomes crucial, signs people don't feel safe (silence/aggression) and your own "style under stress"
 * Style can be physical (stomach clenching, dry eyes), emotional (fear, anger) or behavioural (raised voice, pointed finger)
 * When people don't feel safe, the pool of information changes. People either withhold their ideas, or try to force them in.
+* When others don't feel safe, they will act in ways which bring out the worst in you. (E.g. sarcasm, personal attacks, information overload)
 
 # Case Studies
 
