@@ -22,7 +22,7 @@
  * Controlling: Overstating the facts, dominating the conversation, using direct questions to control, cutting off others, speaking in absolutes and hyperbole
  * Labelling: Categorising something so that it can be dismissed or stereotyped
  * Attacking: Belittling or threatening to squash opposition
-
+* Monitor your own impact on the safety of the conversation
 
 
 
