@@ -9,7 +9,7 @@
 * The aim is not to win, but to find the third option through healthy dialogue
  * Resist the urge to punish the other opinionee
  * Step back, take a breath and _think_
- * "What do I _really_ want here?"
+ * "What do I _really_ want here? How would I act if that was what I wanted?"
 
 # Case Studies
 
