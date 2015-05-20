@@ -23,5 +23,6 @@
 * The mind is a muscle, not a resource
 * Resource: "Leaning to draw with right-brain"
 * Use as many senses as you can to learn
+* Meditate: Try to absorb the surroundings without thinking. If you feel your thoughts wandering, bring them back.
 
 # Case Studies
