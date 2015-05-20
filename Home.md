@@ -5,12 +5,9 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 * Write up formal "Definition of Done" for VoteOn
 * Look into Housing-specific ISA (gov. supplemented)
-* Meeting room meetings
 * Update the werewolf app
-* Alpha wolf, pack wolf, clairvoyant, hermit, bard, vampire. All other roles madman or jester
 * Scala coursework
 * Claim on insurance for Troub
-* review Stevens code review
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
