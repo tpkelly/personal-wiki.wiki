@@ -23,6 +23,7 @@
  * Labelling: Categorising something so that it can be dismissed or stereotyped
  * Attacking: Belittling or threatening to squash opposition
 * Monitor your own impact on the safety of the conversation
+* Mutual purpose is crucial - do others believe I care about their goals, and do they trust my motives?
 
 
 
