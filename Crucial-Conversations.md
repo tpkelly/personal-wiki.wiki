@@ -14,6 +14,17 @@
 * Style can be physical (stomach clenching, dry eyes), emotional (fear, anger) or behavioural (raised voice, pointed finger)
 * When people don't feel safe, the pool of information changes. People either withhold their ideas, or try to force them in.
 * When others don't feel safe, they will act in ways which bring out the worst in you. (E.g. sarcasm, personal attacks, information overload)
+* Silence is used as a means of avoiding potential problems
+ * Masking (E.g. sarcasm, sugar coating): Understating or selectively showing our true opinions
+ * Avoiding: Steering clear of sensitive issues entirely, whilst still talking
+ * Withdrawing: Leaving the conversation or room entirely
+* Aggression: Compel and control others through conversation
+ * Controlling: Overstating the facts, dominating the conversation, using direct questions to control, cutting off others, speaking in absolutes and hyperbole
+ * Labelling: Categorising something so that it can be dismissed or stereotyped
+ * Attacking: Belittling or threatening to squash opposition
+
+
+
 
 # Case Studies
 
