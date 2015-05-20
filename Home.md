@@ -8,6 +8,7 @@ Keeping a list of wiki-like things!
 * Update the werewolf app
 * Scala coursework
 * Claim on insurance for Troub
+* Look into "Busy" flag for desk
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
