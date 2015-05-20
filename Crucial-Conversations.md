@@ -6,6 +6,7 @@
 * People involved in discussions are committed to the result. People who do not or cannot get involved are rarely committed to the final decision
 * "_He that complies against his will is of his own opinion still_" - Samuel Butler
 * The only person you can affect real change in is yourself
+* The aim is not to win, but to find the third option
 
 # Case Studies
 
