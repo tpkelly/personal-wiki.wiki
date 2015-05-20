@@ -7,6 +7,8 @@
 * "_He that complies against his will is of his own opinion still_" - Samuel Butler
 * The only person you can affect real change in is yourself
 * The aim is not to win, but to find the third option through healthy dialogue
+ * Resist the urge to punish the other opinionee
+ * Step back, take a breath and _think_
 
 # Case Studies
 
