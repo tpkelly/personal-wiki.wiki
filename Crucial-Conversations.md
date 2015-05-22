@@ -37,7 +37,17 @@
  * Recognise: Ask why the others want their recommendation
  * Invent: if the goals of each side are at odds, invent a new purpose which is more meaningful or rewarding to both sides
  * Brainstorm: Use the mutual purpose and find strategies which meet everybody's needs
- 
+* Only you can make you mad. If you don't act on your emotions, your emotions will act on you.
+* Our mind turns sequences of events into a story, which triggers our emotional response.
+* _Nothing in this world is good or bad, but thinking makes it so_ - Shakespeare
+* Telling a different story offers a different emotional response
+* Separate story from fact by looking at behaviour, not conclusions
+* Watch out for "clever stories": stories which justify our current course of action with no need for change
+ * Victim stories - "It's not my fault": Exaggerating our own innocence, downplaying our role
+ * Villain stories - "It's all your fault": Overemphasising the others guilt or stupidity
+ * Helpless stories - "There's nothing else I can do": Exaggurating our powerlessness. Focuses on the future, rather than the past. Often stem from Villain stories
+* Clever stories usually match reality, can get us off the hook, keep us from acknowledging our problems
+* Clever stories omit details - Useful stories look at everything by turning victims into actors, villains into humans and helpless into able.
 
 
 
