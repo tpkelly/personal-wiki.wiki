@@ -48,9 +48,14 @@
  * Helpless stories - "There's nothing else I can do": Exaggurating our powerlessness. Focuses on the future, rather than the past. Often stem from Villain stories
 * Clever stories usually match reality, can get us off the hook, keep us from acknowledging our problems
 * Clever stories omit details - Useful stories look at everything by turning victims into actors, villains into humans and helpless into able.
-
-
-
+* Putting difficult information into the pool of knowledge without undue offence requires confidence, humility and skill
+* Don't allow suspicions to violate respect, and don't kill safety with threats and accusations
+* STATE:
+ * Share your facts: Facts are uncontroversial, persuasive, and don't risk insult. Facts should be explained before story
+ * Tell your story: You must be confident in your story, so you must have thought through the facts enough beforehand. Share details, but don't overwhelm the listener with details and separate conclusions. Watch for safety problems and use contrasting as necessary. Don't apologise for your views
+ * Ask for others' paths: After sharing your facts and interpretations, ask for others to do the same
+ * Talk tentatively: Tell your story as a story, rather than disguising it as fact. Keep confidence in your story, but have the humility to allow more information into the pool
+ * Encourage testing: Invite opposing views, and mean it. Consider playing devil's advocate with yourself.
 
 # Case Studies
 
