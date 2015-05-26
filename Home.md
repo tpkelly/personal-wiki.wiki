@@ -6,9 +6,6 @@ Keeping a list of wiki-like things!
 * Write up formal "Definition of Done" for VoteOn
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
-* Scala coursework
-* Claim on insurance for Troub
-* Look into "Busy" flag for desk
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
