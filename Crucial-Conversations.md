@@ -56,6 +56,15 @@
  * Ask for others' paths: After sharing your facts and interpretations, ask for others to do the same
  * Talk tentatively: Tell your story as a story, rather than disguising it as fact. Keep confidence in your story, but have the humility to allow more information into the pool
  * Encourage testing: Invite opposing views, and mean it. Consider playing devil's advocate with yourself.
+* Be curious: The best way to find what drove a participant to silence or violence is to find out their story. Ask to hear it, and mean it.
+* Be patient: Strong emotions take much longer to subside than the train of thought behind it
+* Find the history: Encourage silent or violent participants to retrace their steps to the original facts
+* AMPP: Ask, Mirror, Paraphrase or Prime to find out more from the other participant
+ * Ask others to express themselves
+ * Mirror by describing how they look or act (most useful when words and actions do not match)
+ * Paraphrase to acknowledge the story
+ * Prime by offering your best guess at what the other person is thinking, to get them to respond
+* Build conversation around the points you agree on
 
 # Case Studies
 
