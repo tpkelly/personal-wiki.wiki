@@ -15,10 +15,6 @@ Keeping a list of wiki-like things!
 * Matt: Wolf pup pretending to be a Vampire Hunter knowing no Vampire in play.
 * Chris: Seducer vs Minion (Monk) vs Minion (Sinner) vs Pack wolf vs Vampire Hunter; down to 1-v-1 with Chris being the only one able to vote
 
-# Retrospective points
-* Rules of Engagement for context switching
-* UX Friction: Needs a solution fast
-
 # Language resources
 * [[F# Resources]]
 * [[Scala resources]]
