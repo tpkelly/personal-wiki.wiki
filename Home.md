@@ -3,10 +3,8 @@ Keeping a list of wiki-like things!
 # TODO list
 * Chase up with Chris about Docker linux box (pending his chat with Nic)
 * Finish up course spec for UX study group
-* Write up formal "Definition of Done" for VoteOn
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
-* Register BASS on meetup
 * Put together role-distribution app for Werewolf
 
 # Hall of Fame
