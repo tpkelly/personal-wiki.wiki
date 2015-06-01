@@ -7,6 +7,7 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
 * Register BASS on meetup
+* Put together role-distribution app for Werewolf
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
