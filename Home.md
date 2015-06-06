@@ -13,6 +13,7 @@ Keeping a list of wiki-like things!
 * Make google docs for roles and add Kyle
 * Add Ben to BASS
 * Get the role poll out to players
+* Report back to group about mobile devices and Kyles game findings (especially vampire choices)
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
