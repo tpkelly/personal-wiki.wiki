@@ -9,6 +9,10 @@ Keeping a list of wiki-like things!
 * Rewrite Sam's letter about PiP, focusing on normal levels rather than "good days"
 * Arrange gym induction
 * MOT
+* chat to Matt + Martin about Aleta and Jace
+* Make google docs for roles and add Kyle
+* Add Ben to BASS
+* Get the role poll out to players
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
