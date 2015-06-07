@@ -9,11 +9,9 @@ Keeping a list of wiki-like things!
 * Rewrite Sam's letter about PiP, focusing on normal levels rather than "good days"
 * Arrange gym induction
 * MOT
-* chat to Matt + Martin about Aleta and Jace
 * Make google docs for roles and add Kyle
 * Add Ben to BASS
 * Get the role poll out to players
-* Report back to group about mobile devices and Kyles game findings (especially vampire choices)
 * Chase up about female complaints person
 
 # Hall of Fame
