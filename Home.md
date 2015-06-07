@@ -10,8 +10,7 @@ Keeping a list of wiki-like things!
 * Arrange gym induction
 * MOT
 * Make google docs for roles and add Kyle
-* Add Ben to BASS
-* Get the role poll out to players
+* Get the role poll out to players (by 8th Jun)
 * Chase up about female complaints person
 
 # Hall of Fame
