@@ -8,7 +8,6 @@ Keeping a list of wiki-like things!
 * Put together role-distribution app for Werewolf
 * Arrange gym induction
 * MOT
-* Get the role poll out to players (by 8th Jun)
 * Chase up about female complaints person
 
 # Hall of Fame
