@@ -12,6 +12,7 @@ Keeping a list of wiki-like things!
 * Make google docs for roles and add Kyle
 * Get the role poll out to players (by 8th Jun)
 * Chase up about female complaints person
+* Make Wikia for Wherewolf
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
