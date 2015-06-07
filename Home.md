@@ -6,13 +6,11 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
 * Put together role-distribution app for Werewolf
-* Rewrite Sam's letter about PiP, focusing on normal levels rather than "good days"
 * Arrange gym induction
 * MOT
 * Make google docs for roles and add Kyle
 * Get the role poll out to players (by 8th Jun)
 * Chase up about female complaints person
-* Make Wikia for Wherewolf
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
