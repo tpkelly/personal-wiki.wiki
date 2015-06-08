@@ -5,7 +5,6 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
-* Put together role-distribution app for Werewolf
 * Arrange gym induction
 * MOT
 * Chase up about female complaints person
