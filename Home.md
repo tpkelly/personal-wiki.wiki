@@ -8,6 +8,7 @@ Keeping a list of wiki-like things!
 * Arrange gym induction
 * MOT
 * Chase up about female complaints person
+* Add images to the wherewolf wikia from http://www.wherewolf.it/galleryrevised.php
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
