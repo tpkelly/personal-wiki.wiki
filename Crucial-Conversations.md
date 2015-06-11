@@ -75,6 +75,7 @@
  * Talk until everybody is happy to support the leading idea. Useful when talking about high stake complex issues, or when the issue must have complete support.
 * Assign a name for any actions generated. "We" often means "Someone else".
 * If an action calls for multiple people to get involved, have one name who is the responsible party.
+* Be specific about what you want, what you don't want, and when you want it. Include follow-up methods (email me when you're done, call a meeting, let me know when you've reached this milestone, etc.)
 
 # Case Studies
 
