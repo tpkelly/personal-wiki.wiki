@@ -65,6 +65,16 @@
  * Paraphrase to acknowledge the story
  * Prime by offering your best guess at what the other person is thinking, to get them to respond
 * Build conversation around the points you agree on
+* Dialogue is not decision making. Decision making needs to be handled separately
+ * When a clear position of authority is present, they should choose _how_ the decision should be reached, but not necessarily what the decision is.
+ * When there is not a clear position of authority present, opinions on who should be making the decision should enter the pool of knowledge alongside the knowledge. Jointly decide how to decide.
+* 4 main ways of decision making; Command, consult, vote and consensus.
+ * Command is often dictated by outside forces. There is no choice about what we do, only how we do it.
+ * Consult canvases opinion from outsiders. This may be a small pool of experts, or the general population.
+ * Voting is a very time-efficient approach for when a lot of good options are available, and the voters would be satisfied with any of them getting in. Avoids talking the issues to death for little extra gain.
+ * Talk until everybody is happy to support the leading idea. Useful when talking about high stake complex issues, or when the issue must have complete support.
+* Assign a name for any actions generated. "We" often means "Someone else".
+* If an action calls for multiple people to get involved, have one name who is the responsible party.
 
 # Case Studies
 
