@@ -7,6 +7,7 @@ Keeping a list of wiki-like things!
 * Update the werewolf app
 * Arrange gym induction
 * MOT
+* Claim for glasses on Private Medical
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
