@@ -5,9 +5,8 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
-* Arrange gym induction
-* MOT
 * Claim for glasses on Private Medical
+* Water Chris' plant on Tuesday
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
