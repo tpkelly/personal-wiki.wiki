@@ -6,6 +6,7 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
 * Claim for glasses on Private Medical
+* Put ElectroSwing playlist on iPhone
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
