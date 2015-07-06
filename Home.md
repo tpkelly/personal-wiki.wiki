@@ -14,6 +14,7 @@ Keeping a list of wiki-like things!
 * Matt: Wolf pup pretending to be a Vampire Hunter knowing no Vampire in play.
 * Chris: Seducer vs Minion (Monk) vs Minion (Sinner) vs Pack wolf vs Vampire Hunter; down to 1-v-1 with Chris being the only one able to vote
 * Kyra + Joe: Bluffing the priest check as the wolf and unwoken defector
+* Matt: Guarded Ancestor Lynchee Sinner, when the Lyncher was given a gun by the gunsmith and pulled it on Matt, only to have the Guardian Angel dive in front of the bullet
 
 
 # Language resources
