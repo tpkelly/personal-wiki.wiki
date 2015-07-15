@@ -7,7 +7,6 @@ Keeping a list of wiki-like things!
 * Update the werewolf app
 * Claim for glasses on Private Medical
 * Put ElectroSwing playlist on iPhone
-* Update rent
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
