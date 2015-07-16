@@ -5,7 +5,6 @@ Keeping a list of wiki-like things!
 * Finish up course spec for UX study group
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
-* Claim for glasses on Private Medical
 * Put ElectroSwing playlist on iPhone
 
 # Hall of Fame
