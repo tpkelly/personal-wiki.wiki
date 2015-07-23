@@ -7,6 +7,7 @@ Keeping a list of wiki-like things!
 * Update the werewolf app
 * Put ElectroSwing playlist on iPhone
 * Airship correspondent?
+* Join Sargantanus as "Frosty the'bowman"
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
