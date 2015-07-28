@@ -6,8 +6,6 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
 * Put ElectroSwing playlist on iPhone
-* Airship correspondent?
-* Join Sargantanus as "Frosty the'bowman"
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
@@ -16,7 +14,7 @@ Keeping a list of wiki-like things!
 * Chris: Seducer vs Minion (Monk) vs Minion (Sinner) vs Pack wolf vs Vampire Hunter; down to 1-v-1 with Chris being the only one able to vote
 * Kyra + Joe: Bluffing the priest check as the wolf and unwoken defector
 * Matt: Guarded Ancestor Lynchee Sinner, when the Lyncher was given a gun by the gunsmith and pulled it on Matt, only to have the Guardian Angel dive in front of the bullet
-
+* Pete, Kyle, Simon: during night 1, the alpha attacks the hero farmer and both die. Nosferatu wakes up, tried to revive the alpha and also died. End of night 1, almost half the village is already gone!
 
 # Language resources
 * [[F# Resources]]
