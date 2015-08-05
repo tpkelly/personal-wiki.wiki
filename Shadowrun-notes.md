@@ -1,21 +1,23 @@
-# Session One
+# Game summaries
+
+## Session One
 * Met 'Mr. Smith' (human) and stole a box marked with a rose
 * Punished for not having everybody together to deliver the package
 * Bonus points for stealing belts!
 
-# Session Two
+## Session Two
 * Working for 'The Doctor', tall old elf.
 * Sent to kill a street gang
 * Rescued a large troll instead
 * Delivered troll back to a hospital while sedated
 * Possibility of a tracer from the troll we rescued
 
-# Session Three
-* Meeting contacts at a Dwarven biker pub
+## Session Three
+* Meeting contacts at a Dwarven biker pub (Treacle road)
 * Followed the wrong dwarf
 * Ambushed by private security, the correct dwarf broke us out
 
-=== Things to remember ===
+# Things to remember
 * Codewords have responses for a reason
 * Don't listen to TK
 * Check frequently for tails/traces
