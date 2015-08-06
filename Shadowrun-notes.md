@@ -19,7 +19,7 @@
 
 ## Session Four - Planning
 * Paint van with "asbestos removal"
-* Shopping list: RC toy car, household cleaning products, goldfish tank x2, boiler suits x4, rebreathers x4, tarpaulin, "war chest" from flea market, paperwork + clipboards
+* Shopping list: RC toy car, household cleaning products, goldfish tank x2, boiler suits x4, rebreathers x4, tarpaulin, "war chest" from flea market, paperwork + clipboards, torch, phone
 
 # Things to remember
 * Codewords have responses for a reason
