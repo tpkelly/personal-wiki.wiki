@@ -12,7 +12,7 @@
 * Sent to kill a street gang
 * Rescued a large troll instead
 * Delivered troll back to a hospital while sedated
-* Possibility of a tracer from the troll we rescued
+* Possibility of a tracer from the troll we rescued?
 
 ## Session Three
 * Meeting contacts at a Dwarven biker pub (Treacle road)
