@@ -1,4 +1,6 @@
 # Game summaries
+* [Common roll calculations](https://docs.google.com/document/d/1WtEy-v_42fmXJ1PZ6V5Zn_rjlN4PhdJHlobFgXt-mcM/edit?usp=sharing)
+* [Player rules](https://www.dropbox.com/s/0sykxj5w0okvvpp/Superbookv9.5.pdf?dl=0)
 
 ## Session One
 * Met 'Mr. Smith' (human) and stole a box marked with a rose
@@ -18,9 +20,9 @@
 * Ambushed by private security, the correct dwarf broke us out
 
 ## Session Four - Planning
-* Paint van with "asbestos removal"
-* Shopping list: RC toy car, household cleaning products, goldfish tank x2, boiler suits x4, rebreathers x4, tarpaulin, "war chest" from flea market, paperwork + clipboards, torch
-* Phone (Sony Emperor) w/ Sim: 800Y
+* Shopping list
+* New hideout
+* Level forgery
 
 # Things to remember
 * Codewords have responses for a reason
