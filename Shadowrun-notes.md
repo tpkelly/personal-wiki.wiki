@@ -22,7 +22,9 @@
 ## Session Four - Planning
 * Shopping list
 * New hideout
-* Level forgery
+* Level forgery => 4
+* Get Kyra to use detect magic on me
+* Forge 4x IDs (character unaware of Rachael)
 
 # Things to remember
 * Codewords have responses for a reason
