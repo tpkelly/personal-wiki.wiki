@@ -19,12 +19,18 @@
 * Followed the wrong dwarf
 * Ambushed by private security, the correct dwarf broke us out
 
-## Session Four - Planning
-* Shopping list
+## Session Four
 * New hideout
-* Level forgery => 4
-* Get Kyra to use detect magic on me
-* Forge 4x IDs (character unaware of Rachael)
+* Offered choice of assassination (MegaCorp) or kidnapping mission (Rebel faction), both with the same target - Seamus Cooke (Elven City Official)
+* Both alternatives posed through the Doctor
+* Chose kidnap mission
+* Best time was at an opening of a park in the slums (pet project of Seamus)
+* Kyra providing surveillance, Rachel on standby for distraction, TK + JK to steal helicopter
+* Security team (all elves) was alerted to the pilot going silent, and tried to escape the area.
+* Mark Gruffalo heads them off, scares them off, picks up Seamus and puts him into the helicopter.
+* One security team member remains (Rachael, but we're not supposed to acknowledge that), who gets enraged.
+* Seamus delivered unharmed to the dropoff point, where another team of elves collected him.
+* Kyle + Kyra then decide to fly the stolen helicopter at the MegaCorp. Kyle gets a verbal warning, Kyra gets warning shots. Kyle forfeits half his payment to Kyra for talking her into the plan.
 
 # Things to remember
 * Codewords have responses for a reason
