@@ -32,6 +32,13 @@
 * Seamus delivered unharmed to the dropoff point, where another team of elves collected him.
 * Kyle + Kyra then decide to fly the stolen helicopter at the MegaCorp. Kyle gets a verbal warning, Kyra gets warning shots. Kyle forfeits half his payment to Kyra for talking her into the plan.
 
+# Questions for mission prep
+* How much are we getting paid?
+* What is the main objective?
+* Are there any sub-objectives?
+* How do we identify the correct person at the drop-off? (If not "The Doctor")
+* What is the lay of the land? (Maps, entry points, etc.)
+
 # Things to remember
 * Codewords have responses for a reason
 * Don't listen to TK
