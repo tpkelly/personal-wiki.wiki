@@ -32,6 +32,9 @@
 * Seamus delivered unharmed to the dropoff point, where another team of elves collected him.
 * Kyle + Kyra then decide to fly the stolen helicopter at the MegaCorp. Kyle gets a verbal warning, Kyra gets warning shots. Kyle forfeits half his payment to Kyra for talking her into the plan.
 
+## Session Five prep
+* Need to level Etiquette, consider leveling the Social skill group instead.
+
 # Questions for mission prep
 * How much are we getting paid?
 * What is the main objective?
