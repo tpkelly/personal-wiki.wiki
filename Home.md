@@ -21,3 +21,4 @@ Keeping a list of wiki-like things!
 * [[F# Resources]]
 * [[Scala resources]]
 * [[Book Summaries]]
+* Heroku: Remember to "set HOMEDRIVE=C:" when running as admin
