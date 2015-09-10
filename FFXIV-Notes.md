@@ -12,6 +12,7 @@
 * [Alternative macro generator](http://www.garytay.net/ffxiv_macro/)
 * [Best in slot](http://forum.square-enix.com/ffxiv/threads/91516-Best-materia-setup-for-crafters?p=1273980#post1273980)
 * [3-star rotation](http://www.ffxivguild.com/ffxiv-end-game-crafting-rotations-master-star/)
+* [Heavensward melds](https://www.reddit.com/r/ffxiv/comments/3bt5is/30_crafting_max_melds/)
 
 ## Gathering
 * [Best in slot](http://ffxiv.ariyala.com/P2FR)
