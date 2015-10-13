@@ -33,7 +33,23 @@
 * Kyle + Kyra then decide to fly the stolen helicopter at the MegaCorp. Kyle gets a verbal warning, Kyra gets warning shots. Kyle forfeits half his payment to Kyra for talking her into the plan.
 
 ## Session Five prep
-* Need to level Etiquette, consider leveling the Social skill group instead.
+* Contacted by "The Doctor" and informed we have a new comrade and job.
+* New comrade is Mark, who introduces himself as "Deriggeur", an elven rigger.
+* Same client as Session 4
+* Brought to client HQ: Single storey building taking up one city block.
+* Met by elf and 2x trolls at the door, trolls wearing explosive collars (Battle Royale style)
+* Led to a large hall area and asked to surrender weapons. "Judge intentions" revealed something was off about the request.
+* Led to office at the back where we encountered city official from last round + his twin brother, 2 orcs and 2 trolls.
+* Revealed that they were part of an organisation trying to eliminate all races except "pure elves".
+* Particular hatred for 
+* Brothers flee and lock door, leaving us in combat.
+* Break through the door to the next room, finding a console controlling all the collars plus many many credsticks
+* Loot the room (x8) ensues, chose to deactivate rather than detonate the collars.
+
+## Session Six prep
+* Re-level karma to 1
+* Check if able to take dropped neckbrace
+* Find out how "The Doctor" found our hideout, and hide it again.
 
 # Questions for mission prep
 * How much are we getting paid?
