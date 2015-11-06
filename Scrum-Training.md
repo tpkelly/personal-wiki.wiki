@@ -4,6 +4,7 @@
 * An iterative, incremental approach to optimise predictability and minimise risk
 * Formed from Transparency, Inspection and Adaption
 * Scrum's roles, artifacts, events and rules are immutable. Implementing only parts of Scrum is possible but the result is not Scrum.
+* Work is organised so that the pace of completion is sustainable indefinitely.
 
 ### Transparency
 * Common standards and languages so that observers share a common understanding of what is being seen
@@ -114,3 +115,10 @@
 * The sum of all items completed during a sprint, and the value of the increments during previous sprints.
 * Must be in a usable condition by the end of a sprint, regardless of whether the PO decides to release it.
 * Each increment adds to all prior increments and is thoroughly tested for regressions.
+
+## Agile
+* Agile gives people respect and responsibility for their ability to analyse and solve problems.
+* Agile requires a very high level of discipline.
+* Agile prefers working software over comprehensive documentation, as feedback is much easier and clearer from working software than the plan for a piece of software.
+* Change is not disruptive but instead forms a natural part of the process.
+* Value is only a prediction and is verified by releasing a product to the marketplace.
