@@ -3,10 +3,13 @@
 * Founded on an empirical process control theory: knowledge from experience, decisions based on what is known
 * An iterative, incremental approach to optimise predictability and minimise risk
 * Formed from Transparency, Inspection and Adaption
+* Scrum's roles, artifacts, events and rules are immutable. Implementing only parts of Scrum is possible but the result is not Scrum.
 
 ## Transparency
 * Common standards and languages so that observers share a common understanding of what is being seen
-* Share a common definition of "Done".
+* Share a common definition of "Done" across the entire Scrum team or teams.
+* If there is incomplete transparency, decisions may be flawed, value may diminish and risk may increase.
+* Transparency requires the SM working with the PO, DT and all other involved parties.
 
 ## Inspection
 * Frequently introspect to detect undesirable variances.
@@ -110,3 +113,4 @@
 ## Increment
 * The sum of all items completed during a sprint, and the value of the increments during previous sprints.
 * Must be in a usable condition by the end of a sprint, regardless of whether the PO decides to release it.
+* Each increment adds to all prior increments and is thoroughly tested for regressions.
