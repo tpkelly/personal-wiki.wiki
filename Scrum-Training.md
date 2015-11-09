@@ -118,7 +118,9 @@
 
 ## Agile
 * Agile gives people respect and responsibility for their ability to analyse and solve problems.
+* Agility cannot be planned or dictated, and must be constantly evolving.
 * Agile requires a very high level of discipline.
 * Agile prefers working software over comprehensive documentation, as feedback is much easier and clearer from working software than the plan for a piece of software.
 * Change is not disruptive but instead forms a natural part of the process.
 * Value is only a prediction and is verified by releasing a product to the marketplace.
+* There are no handovers, macro (to another team) or micro (within a team).
