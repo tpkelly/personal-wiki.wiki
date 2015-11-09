@@ -41,15 +41,27 @@
 * Led to a large hall area and asked to surrender weapons. "Judge intentions" revealed something was off about the request.
 * Led to office at the back where we encountered city official from last round + his twin brother, 2 orcs and 2 trolls.
 * Revealed that they were part of an organisation trying to eliminate all races except "pure elves".
-* Particular hatred for 
+* Particular hatred for dwarves
 * Brothers flee and lock door, leaving us in combat.
 * Break through the door to the next room, finding a console controlling all the collars plus many many credsticks
 * Loot the room (x8) ensues, chose to deactivate rather than detonate the collars.
 
-## Session Six prep
-* Re-level karma to 1
-* Check if able to take dropped neckbrace
-* Find out how "The Doctor" found our hideout, and hide it again.
+## Session Six
+* Relevelled Karma to 1
+* Rachel goes missing and begins texting nonsense
+* Track to an abandoned building in the slums
+* Fight past ghouls, rats and dogs to find a room with a tesla coil blocking the door
+* Bust through the wall, find a vampire doctor healing Rachel
+* Asked to pay 200k nyn for implants to repair her mind
+* Picked option B to turn her into a vampire
+* Kyle disappears off in the meanwhile, not heard from since
+* Rachel dropped off at home
+* NB: Hideout is moved and re-hidden from "The Doctor"
+
+## Session Seven Prep
+* Receiving 50k + 10k from Kyra + Mark
+ * 20k to Kyle?
+* Check about leveling social skill group
 
 # Questions for mission prep
 * How much are we getting paid?
