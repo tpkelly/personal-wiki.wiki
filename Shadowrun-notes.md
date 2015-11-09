@@ -32,7 +32,7 @@
 * Seamus delivered unharmed to the dropoff point, where another team of elves collected him.
 * Kyle + Kyra then decide to fly the stolen helicopter at the MegaCorp. Kyle gets a verbal warning, Kyra gets warning shots. Kyle forfeits half his payment to Kyra for talking her into the plan.
 
-## Session Five prep
+## Session Five
 * Contacted by "The Doctor" and informed we have a new comrade and job.
 * New comrade is Mark, who introduces himself as "Deriggeur", an elven rigger.
 * Same client as Session 4
