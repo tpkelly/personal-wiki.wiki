@@ -44,6 +44,7 @@
 
 ### Scrum Master
 * Responsible for ensuring that Scrum is understood and enacted.
+* Responsible for removing impediments from the DT. This may involve showing the team the right tools, training and insights, rather than fixing the problem for the team.
 * Helps those outside the team understand which of their interactions are and are not helpful.
 * Causes change that increases the productivity of the Scrum team
 * Coaches the organisation on Scrum adoption
@@ -115,6 +116,7 @@
 * The sum of all items completed during a sprint, and the value of the increments during previous sprints.
 * Must be in a usable condition by the end of a sprint, regardless of whether the PO decides to release it.
 * Each increment adds to all prior increments and is thoroughly tested for regressions.
+* No undone work may be part of the increment.
 
 ## Agile
 * Agile gives people respect and responsibility for their ability to analyse and solve problems.
@@ -124,3 +126,42 @@
 * Change is not disruptive but instead forms a natural part of the process.
 * Value is only a prediction and is verified by releasing a product to the marketplace.
 * There are no handovers, macro (to another team) or micro (within a team).
+
+## Values
+* Scrum at its heart consists of 5 values; Commitment, Focus, Openness, Respect and Courage.
+* Anything used alongside Scrum or changes to Scrum should preserve these values.
+
+### Commitment
+* Being dedicated to a cause.
+* This is not a contractual obligation. Committing to a sprint does not mean that the work will be delivered "no matter what".
+* Commitment to a sprint means to aim to match the forecast.
+* Commitment includes committing to the team and collaboration, quality, learning, doing the best they can every day, self-organising, to agile principles, working software, to maintaining the definition of "Done", transparency, and constant evolution.
+
+### Focus
+* Looking at what is important now.
+* The future is highly uncertain and so deserves less focus.
+* Focusing on what is within the sprint length, and taking what is outside with a pinch of salt.
+* Focusing further on the daily scrum and the day's work.
+
+### Openness
+* Transparency and Honesty.
+* Allows for better decisions to be made by making more accurate information available.
+* Being open to people; acknowledging that people are not robots or resources, and not easily replaceable.
+* Open to collaborate across disciplines.
+* Open to sharing and receiving feedback.
+
+### Respect
+* Respect for people, their experience and personal background.
+* Respect for others' opinions.
+* Respect for the wider environment and the change it may bring.
+* Respect for users by fixing their problems.
+* Respect for the accountability of the Scrum roles.
+
+### Courage
+* Courage in being able to challenge an idea and adapt.
+* Able to admit that requirements will not be perfect, and that no plan can capture the full complexity of reality.
+* Consider change as a source of inspiration.
+* Courage not to deliver incomplete or insufficient software.
+* Courage to share all information with the team and organisation.
+* Courage to admit flaws and that nobody is perfect.
+* Courage to make a decision to make progress, rather than remaining blocked.
