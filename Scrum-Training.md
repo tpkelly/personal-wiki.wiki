@@ -97,7 +97,7 @@
 ## Artifacts
 
 ### Product Backlog
-* An ordered list of everything that might b needed in the product
+* An ordered list of everything that might be needed in the product
 * Single source of requirements for any change to the product
 * Managed by the PO.
 * A Product Backlog is never complete while the product still exists.
