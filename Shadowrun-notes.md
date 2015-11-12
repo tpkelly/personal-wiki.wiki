@@ -58,10 +58,20 @@
 * Rachel dropped off at home
 * NB: Hideout is moved and re-hidden from "The Doctor"
 
-## Session Seven Prep
-* Receiving 50k + 10k from Kyra + Mark
- * 20k to Kyle?
-* Check about leveling social skill group
+## Session Seven
+* Shorter than usual sessions
+* Kyle tried to raid a corp, but ended up becoming a biological experiment
+* Kyle is now implanted with a symbiote to boost his health and healing.
+* Tried to arrange deals with morgues for food supply for our new vampire runner.
+* First morgue (Independent): Initially turned down but after providing money they brought out a coffin with a mannequin, full of coccaine.
+* Second morgue (Corp-owned): Approached as a corporation entity, but told to get out almost immediately.
+* Third morgue (Security-owned): Deal successful, "buying in bulk" @ 600 nyn/body.
+* Rachel will need 2 bodies per week. We paid for 1 weeks worth, but she can sort the rest out herself.
+
+### Session 8 prep
+* Need 35 karma to level diplomacy to 4
+* Will be on 29 after training
+* Try and find a buyer for the coffin
 
 # Questions for mission prep
 * How much are we getting paid?
