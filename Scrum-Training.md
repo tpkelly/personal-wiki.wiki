@@ -116,7 +116,7 @@
 * The sum of all items completed during a sprint, and the value of the increments during previous sprints.
 * Must be in a usable condition by the end of a sprint, regardless of whether the PO decides to release it.
 * Each increment adds to all prior increments and is thoroughly tested for regressions.
-* No undone work may be part of the increment.
+* No unfinished work may be part of the increment.
 
 ## Agile
 * Agile gives people respect and responsibility for their ability to analyse and solve problems.
