@@ -79,6 +79,7 @@
 * Only the DT will attend - The SM ensures the meeting occurs and is time-boxed.
 * May lead to further discussions after the meeting to go into more details.
 * A key "inspect and adapt" meeting.
+* When multiple scrum teams work on the same product, there should be a scrum-of-scrums attended by a representative from each of the DTs.
 
 ### Sprint Review
 * Time-boxed to 4 hours for a 1 month sprint
