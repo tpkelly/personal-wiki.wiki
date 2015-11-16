@@ -40,7 +40,7 @@
 * Cross-functional and self-organising.
 * No titles for the DT members apart from Developer. No sub-teams.
 * Accountability belongs to the team as a whole, not any individual within the team.
-* 4-8 team members (not including PO+SM), to minimise skill constraints without introducing coordination issues.
+* 3-9 team members (not including PO+SM), to minimise skill constraints without introducing coordination issues.
 
 ### Scrum Master
 * Responsible for ensuring that Scrum is understood and enacted.
