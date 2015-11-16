@@ -4,6 +4,7 @@ Keeping a list of wiki-like things!
 * Look into Housing-specific ISA (gov. supplemented)
 * Update the werewolf app
 * Put ElectroSwing playlist on iPhone
+* Design WW tshirts and get quote for 40 printed
 
 # Hall of Fame
 * Aleta: Jester, claims first night to be Clairvoyant, burned with 16 votes.
