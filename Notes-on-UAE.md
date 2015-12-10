@@ -21,5 +21,6 @@
 * Young men in the presence of elders are expected to listen more and speak less.
 * It is customary to remove shoes before entering a private residence.
 * Emiratis stand close to each other when interacting
+* Ramadan 2016 is June 6th - July 5th
 
 * See http://www.everyculture.com/To-Z/United-Arab-Emirates.html
