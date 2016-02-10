@@ -1,0 +1,20 @@
+- Were alternative locations for the bike racks considered besides the parking space?
+- Pros and cons of a roofed rack 
+- Why was it pitched as 1 parking space removed instead of 1.5?
+- Was the limit of 2 motorbikes known about before last week, and if so why was it not raised during the months when Jason was browsing and buying a new motorbike?
+- Have you spoken to Sam I about his plans to get a moped for his commute?
+- For an issue affecting the day-to-day of developers, why was nobody consulted?
+- How do we decide which motorcycle loses the luxury? Leigh cannot get into work without it, Jason cannot guarantee to be in the office on time without it, and Andy loses hours a week of time with his family without it.
+- How do we match the sustainable travel incentives with the changes to parking?
+- How do we plan to deal with the ongoing double car bookings? Parking in the Cambridge spot?
+
+If intending to go forwards;
+- Renaming the current parking meeting rooms to Motorcycle 1, 2 and Car parking
+- Possibility of floor markings for M/Cs and pedestrian gangway
+
+Concerns;
+- The full extent of the changes were not made clear until last week: Transparency is paramount especially when day-to-day lives are affected.
+- Nic is out-of-the-loop on an issue he plans to make large changes to; didn't know that Jason has a motorbike or that Lauren drives even more than I do.
+- The anti-petrol principles are being forced upon an office under the guise of sustainable commuting, and the office is not on board with this.
+- Nic attempting to force Concept4 to ignore the critical issues raised by Concept4
+- Public transport in Bristol at peak hours is not close to effective; can be a 30 minute or 2 hour commute in and out of town
