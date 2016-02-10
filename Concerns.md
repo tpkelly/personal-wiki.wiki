@@ -8,11 +8,11 @@
 - How do we match the sustainable travel incentives with the changes to parking?
 - How do we plan to deal with the ongoing double car bookings? Parking in the Cambridge spot?
 
-If intending to go forwards;
+### If intending to go forwards
 - Renaming the current parking meeting rooms to Motorcycle 1, 2 and Car parking
 - Possibility of floor markings for M/Cs and pedestrian gangway
 
-Concerns;
+### Concerns
 - The full extent of the changes were not made clear until last week: Transparency is paramount especially when day-to-day lives are affected.
 - Nic is out-of-the-loop on an issue he plans to make large changes to; didn't know that Jason has a motorbike or that Lauren drives even more than I do.
 - The anti-petrol principles are being forced upon an office under the guise of sustainable commuting, and the office is not on board with this.
