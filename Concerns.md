@@ -6,6 +6,7 @@
 - For an issue affecting the day-to-day of developers, why was nobody consulted?
 - How do we decide which motorcycle loses the luxury? Leigh cannot get into work without it, Jason cannot guarantee to be in the office on time without it, and Andy loses hours a week of time with his family without it.
 - How do we match the sustainable travel incentives with the changes to parking?
+- Is Layout #3 still on the cards? Is the goal still for 100% sustainable travel? What happens to Leigh if we do that?
 - How do we plan to deal with the ongoing double car bookings? Parking in the Cambridge spot?
 - How do we avoid other companies using our racks?
 
