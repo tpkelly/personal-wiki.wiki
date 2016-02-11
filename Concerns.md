@@ -8,6 +8,12 @@
 - How do we match the sustainable travel incentives with the changes to parking?
 - How do we plan to deal with the ongoing double car bookings? Parking in the Cambridge spot?
 
+### Questions
+- Who besides John commutes by car on a daily basis?
+- How much is the day rate on the nearest car park?
+- How long has Jason had his bike?
+- How often does Lauren drive in?
+
 ### If intending to go forwards
 - Renaming the current parking meeting rooms to Motorcycle 1, 2 and Car parking
 - Possibility of floor markings for M/Cs and pedestrian gangway
@@ -18,3 +24,4 @@
 - The anti-petrol principles are being forced upon an office under the guise of sustainable commuting, and the office is not on board with this.
 - Nic attempting to force Concept4 to ignore the critical issues raised by Concept4
 - Public transport in Bristol at peak hours is not close to effective; can be a 30 minute or 2 hour commute in and out of town
+- Standing desks are as much of a luxury as car parking. The problem is not that they are a luxury but that we already have them.
