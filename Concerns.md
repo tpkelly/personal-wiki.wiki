@@ -7,6 +7,7 @@
 - How do we decide which motorcycle loses the luxury? Leigh cannot get into work without it, Jason cannot guarantee to be in the office on time without it, and Andy loses hours a week of time with his family without it.
 - How do we match the sustainable travel incentives with the changes to parking?
 - How do we plan to deal with the ongoing double car bookings? Parking in the Cambridge spot?
+- How do we avoid other companies using our racks?
 
 ### Questions
 - Who besides John commutes by car on a daily basis?
@@ -24,4 +25,4 @@
 - The anti-petrol principles are being forced upon an office under the guise of sustainable commuting, and the office is not on board with this.
 - Nic attempting to force Concept4 to ignore the critical issues raised by Concept4
 - Public transport in Bristol at peak hours is not close to effective; can be a 30 minute or 2 hour commute in and out of town
-- Standing desks are as much of a luxury as car parking. The problem is not that they are a luxury but that we already have them.
+- Standing desks are as much of a luxury as car parking. The problem is not that they are a luxury but that we already have them - You could not email around the office and say "we are removing 1/3 of the standing desks, work out amongst yourselves who gives them up".
