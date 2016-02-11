@@ -1,3 +1,5 @@
+- Clarify what my biases are, and what they are not
+
 - Were alternative locations for the bike racks considered besides the parking space?
 - Pros and cons of a roofed rack 
 - Why was it pitched as 1 parking space removed instead of 1.5?
