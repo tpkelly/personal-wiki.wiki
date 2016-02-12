@@ -34,4 +34,4 @@
 ### YPD Retro
 - Keep doing: what you're doing, I think you do it well.
 - Start doing: Getting more involved with the rest of the office. Look to join us for lunch at least once per week during peak times (around 1pm) and if possible sit with us rather than across the room.
-- Stop doing: Sugarcoating. It masks important information and can heavily mismanage people's expectations.
+- Stop doing: We need more transparency in the office. Be open about what you are up to, and try to avoid sugarcoating it too much. We have the infrastructure in place via the fortnightly office stand-ups; this all could have been avoided if you had introduced it on screen as "I've got something great to show you guys, here is the new plan for the bike racks" and let people ask questions town-hall style.
