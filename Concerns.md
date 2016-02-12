@@ -1,7 +1,7 @@
 - Clarify what my biases are, and what they are not
 
 - Were alternative locations for the bike racks considered besides the parking space?
-- Pros and cons of a roofed rack 
+- Pros and cons of a roofed rack
 - Why was it pitched as 1 parking space removed instead of 1.5?
 - Was the limit of 2 motorbikes known about before last week, and if so why was it not raised during the months when Jason was browsing and buying a new motorbike?
 - Have you spoken to Sam I about his plans to get a moped for his commute?
@@ -29,3 +29,8 @@
 - Nic attempting to force Concept4 to ignore the critical issues raised by Concept4
 - Public transport in Bristol at peak hours is not close to effective; can be a 30 minute or 2 hour commute in and out of town
 - Standing desks are as much of a luxury as car parking. The problem is not that they are a luxury but that we already have them - You could not email around the office and say "we are removing 1/3 of the standing desks, work out amongst yourselves who gives them up".
+
+### YPD Retro
+- Keep doing: what you're doing, I think you do it well.
+- Start doing: Getting more involved with the rest of the office. Look to join us for lunch at least once per week during peak times (around 1pm) and if possible sit with us rather than across the room.
+- Stop doing: Sugarcoating. It masks important information and can heavily mismanage people's expectations.
