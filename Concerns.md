@@ -26,8 +26,9 @@
 - The full extent of the changes were not made clear until last week: Transparency is paramount especially when day-to-day lives are affected.
 - Nic is out-of-the-loop on an issue he plans to make large changes to; didn't know that Jason has a motorbike or that Lauren drives even more than I do.
 - The anti-petrol principles are being forced upon an office under the guise of sustainable commuting, and the office is not on board with this - what if the company lunch only covered gluten free meals?
+- The sustainable travel incentives of the company have not been mentioned in the process (Cycle to Work scheme, Seasonal Travel Loan). Are these still in existence and are there any others?
 - Nic attempting to force Concept4 to ignore the critical issues raised by Concept4
-- Public transport in Bristol at peak hours is not close to effective; can be a 30 minute or 2 hour commute in and out of town
+- Public transport in Bristol at peak hours is not close to effective; can be a 30 minute or 2 hour commute in and out of town. A common theme at Wednesday's meeting was "I want to know with reliability that I can get to work without being late for work".
 - Standing desks are as much of a luxury as car parking. The problem is not that they are a luxury but that we already have them - You could not email around the office and say "we are removing 1/3 of the standing desks, work out amongst yourselves who gives them up".
 
 ### YPD Retro
