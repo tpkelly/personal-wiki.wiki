@@ -50,6 +50,8 @@ There is also a follow-up quest available from level 30 which allows you to summ
 - Quests will give you xp, you should pick them up when you find them
 - Dungeons give you a constant feed of xp, and can be a great way too.
 - The hunting log can give massive xp bonuses for killing just a handful of enemies.
+- The challenge log (/challengelog) has a set of small tasks which can earn bonus xp if completed, such as "Complete 5 dungeons". These challenges reset once per week.
+- Duty roulettes give an xp bonus in exchange for randomising the duty you participate in (Available after level 16). The bonus is available once per day.
 - Killing monsters/mobs in quick succession earns an xp chain bonus, but the higher the chain the less time you have to kill the next monster.
 - FATEs appear periodically in zones outside of towns, and give an xp bonus for participating (even if you fail to complete it), which increases the more you participate. Your bonus depends on how much your party does, not just yourself so partying up can help.
 - +30% xp bonus under level 30 for completing the Hall of the novice and earning a [Brand-new Ring](http://ffxiv.gamerescape.com/wiki/Brand-new_Ring) at the end.
