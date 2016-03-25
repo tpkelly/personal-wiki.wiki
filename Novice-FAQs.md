@@ -1,16 +1,16 @@
-## How do I maximise exp?
+### How do I maximise exp?
 - 
 
-## How do I earn money?
+### How do I earn money?
 
-## Where do I earn my mount?
+### Where do I earn my mount?
 
-## How do I choose a guild to join?
+### How do I choose a guild to join?
 
-## Where's my next Main Story Quest?
+### Where's my next Main Story Quest?
 
-## Where do I unlock XYZ?
+### Where do I unlock XYZ?
 
-## What does this acronym mean?
+### What does this acronym mean?
 
-## How do I leave the channel?
+### How do I leave the channel?
