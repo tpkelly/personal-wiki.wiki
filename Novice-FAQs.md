@@ -54,22 +54,6 @@
 - +20% xp if a mentor and new adventurer under level 20 are fighting together in a dungeon, FATE, guildhest or in the open world.
 - +100% bonus under level 50 when leveling a second class. If the class is a lower level than another class you have, you will earn an xp bonus until it catches up. Above level 50 this still applies but the bonus is reduced to +50%.
 
-### How do I earn money?
-
-### Where's my next Main Story Quest?
-
-![Main Story Quest icon](http://vignette4.wikia.nocookie.net/ffxiv-new/images/d/d7/MSQuests.png/revision/latest?cb=20130828211302)
-
-This icon indicates a Main Story Quest. The next quest will always continue from where the last one finished, but some may be locked to a level requirement.
-
-You can see where the next quest will be in your /journal or /recommended list of quests.
-### How do I choose a guild to join?
-
-### What important side quests should I be doing?
-- TODO: the 3 dances, challange log, dye system, aesthetican, reteiner ventures, mateira sidequests
-
-### What are all these crystals in towns and camps?
-
 ### Where do I unlock the XYZ job/class?
 
 For classes (i.e. the base jobs) you unlock them from the guild in the main cities;
@@ -121,6 +105,22 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
  - Flash (MRD 08) + Provoke (MRD 22) for tanks, both useful taunts 
  - Invigorate (LNC 22) for melee dps instantly restores TP
  - Stoneskin (CNJ 34) adds a barrier which absorbs damage on a target
+
+### How do I earn money?
+
+### Where's my next Main Story Quest?
+
+![Main Story Quest icon](http://vignette4.wikia.nocookie.net/ffxiv-new/images/d/d7/MSQuests.png/revision/latest?cb=20130828211302)
+
+This icon indicates a Main Story Quest. The next quest will always continue from where the last one finished, but some may be locked to a level requirement.
+
+You can see where the next quest will be in your /journal or /recommended list of quests.
+### How do I choose a guild to join?
+
+### What important side quests should I be doing?
+- TODO: the 3 dances, challange log, dye system, aesthetican, reteiner ventures, mateira sidequests
+
+### What are all these crystals in towns and camps?
 
 ### What helpful keybinds are there? (PC)
 
