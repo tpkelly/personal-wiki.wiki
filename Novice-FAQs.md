@@ -27,6 +27,64 @@ You can see where the next quest will be in your /journal or /recommended list o
 
 ### Where do I unlock the XYZ job/class?
 
+For classes (i.e. the base jobs) you unlock them from the guild in the main cities;
+- Marauder (Limsa lominsa)
+- Gladiator (Ul'dah)
+- Pugilist (Ul'dah)
+- Lancer (Gridania)
+- Archer (Gridania)
+- Rogue (Limsa Lominsa)
+- Conjurer (Gridania)
+- Thaumaturge (Ul'dah)
+- Arcanist (Limsa Lominsa)
+
+Crafting and gathering classes are also unlocked from guilds
+- Carpenter (Gridania)
+- Blacksmith (Limsa Lominsa)
+- Armorer (Limsa Lominsa)
+- Goldsmith (Ul'dah)
+- Leatherworker (Gridania)
+- Weaver (Ul'dah)
+- Alchemist (Ul'dah)
+- Culinarian (Limsa Lominsa)
+- Botanist (Gridania)
+- Miner (Ul'dah)
+- Fisher (Limsa Lominsa)
+
+Jobs are the "advanced" classes, which are unlocked through quests. Each job quest requires a level 30 and level 15 class to unlock, and the level 30 class quest of the former to have been completed.
+- Warrior (Marauder 30, Gladiator 15)
+- Paladin (Gladiator 30, Conjurer 15)
+- Monk (Pugilist 30, Lancer 15)
+- Dragoon (Lancer 30, Marauder 15)
+- Bard (Archer 30, Pugilist 15)
+- White Mage (Conjurer 30, Arcanist 15)
+- Black Mage (Thaumaturge 30, Archer 15)
+- Summoner (Arcanist 30, Thaumaturge 15)
+- Scholar (Arcanist 30, Conjurer 15)
+- Ninja (Rogue 30, Pugilist 15)
+
+There are also 3 Heavensward-only jobs which do not have a base class they build on, but instead require you to have completed the entire level 50 main story questline, and have purchased the first expansion pack, [Heavensward](http://eu.finalfantasyxiv.com/heavensward/).
+- Dark Knight
+- Machinist
+- Astrologian
+
+### What is level sync?
+
 ### What does this acronym mean?
+- MSQ = Main story quest
+- GLA = Gladiator
+- PLD = Paladin
+- MRD = Marauder
+- WAR = Warrior
+- PGL = Pugilist
+- MNK = Monk
+- LNC = Lancer
+- DRG = Dragoon
+- ARC = Archer
+- BRD = Bard
+- ROG = Rogue
+- CNJ = Conjurer
+- THM = Thaumaturge
+- ACN = Arcanist
 
 ### How do I leave the channel?
