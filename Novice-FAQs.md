@@ -54,7 +54,7 @@ Crafting and gathering classes are also unlocked from guilds
 - [Carpenter](http://ffxiv.gamerescape.com/wiki/Carpenter) (Gridania)
 - [Blacksmith](http://ffxiv.gamerescape.com/wiki/Blacksmith) (Limsa Lominsa)
 - [Armorer](http://ffxiv.gamerescape.com/wiki/Armorer) (Limsa Lominsa)
-- [Goldsmith]http://ffxiv.gamerescape.com/wiki/Goldsmith) (Ul'dah)
+- [Goldsmith](http://ffxiv.gamerescape.com/wiki/Goldsmith) (Ul'dah)
 - [Leatherworker](http://ffxiv.gamerescape.com/wiki/Leatherworker) (Gridania)
 - [Weaver](http://ffxiv.gamerescape.com/wiki/Weaver) (Ul'dah)
 - [Alchemist](http://ffxiv.gamerescape.com/wiki/Alchemist) (Ul'dah)
