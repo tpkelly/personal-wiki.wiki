@@ -85,7 +85,9 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 - In general, Tanks want Vitality, Melee wants Strength, Ranged physical attackers want Dexterity, Ranged magic attackers want Intelligence, Healers want Mind. However Ninjas and Rogues benefit more from Dexterity.
 - You can use some abilities from other classes you have leveled under the "Additional" section of "Actions & Traits". Important abilities include:
  - Swiftcast (THM 26) for mages, allowing instant cast of the next spell.
- - Flash (MRD08) + Provoke (MRD22) for tanks, both useful taunts 
+ - Flash (MRD 08) + Provoke (MRD 22) for tanks, both useful taunts 
+ - Invigorate (LNC 22) for melee dps instantly restores TP
+ - Stoneskin (CNJ 34) adds a barrier which absorbs damage on a target
 
 ### What does this acronym mean?
 - ACN = Arcanist
