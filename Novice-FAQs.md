@@ -1,6 +1,9 @@
-## How do I earn exp?
+## How do I maximise exp?
+- 
 
 ## How do I earn money?
+
+## Where do I earn my mount?
 
 ## How do I choose a guild to join?
 
