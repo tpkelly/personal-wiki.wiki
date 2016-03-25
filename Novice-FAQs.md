@@ -75,20 +75,28 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 - 
 
 ### What does this acronym mean?
-- MSQ = Main story quest
-- GLA = Gladiator
-- PLD = Paladin
-- MRD = Marauder
-- WAR = Warrior
-- PGL = Pugilist
-- MNK = Monk
-- LNC = Lancer
-- DRG = Dragoon
-- ARC = Archer
-- BRD = Bard
-- ROG = Rogue
-- CNJ = Conjurer
-- THM = Thaumaturge
 - ACN = Arcanist
+- ARC = Archer
+- AST = Astrologian
+- BLM = Black Mage
+- BRD = Bard
+- CNJ = Conjurer
+- DRG = Dragoon
+- DRK = Dark Knight
+- GLA = Gladiator
+- LNC = Lancer
+- MCH = Machinist
+- MNK = Monk
+- MRD = Marauder
+- MSQ = Main story quest
+- NIN = Ninja
+- PGL = Pugilist
+- PLD = Paladin
+- ROG = Rogue
+- SCH = Scholar
+- SMN = Summoner
+- THM = Thaumaturge
+- WAR = Warrior
+- WHM = White Mage
 
 ### How do I leave the channel?
