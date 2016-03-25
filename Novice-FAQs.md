@@ -9,11 +9,11 @@
 
 ### How do I earn money?
 
+### Where's my next Main Story Quest?
+
 ### Where do I earn my mount?
 
 ### How do I choose a guild to join?
-
-### Where's my next Main Story Quest?
 
 ### What important side quests should I be doing?
 
