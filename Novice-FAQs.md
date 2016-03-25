@@ -1,3 +1,45 @@
+### What does this acronym mean?
+- ACN = Arcanist
+- ARC = Archer
+- AST = Astrologian
+- BLM = Black Mage
+- BRD = Bard
+- CNJ = Conjurer
+- DEX = Dexterity
+- DPS = Damage per second, also used to refer to damage dealing classes (i.e. not tanks or healers)
+- DRG = Dragoon
+- DRK = Dark Knight
+- GC = Grand Company (Gridania's Twin Adders, Ul'dah's Immortal Flames and Limsa Lominsa's Maelstrom)
+- GLA = Gladiator
+- FC = Free Company (aka Player-run guilds)
+- INT = Inteligence
+- LNC = Lancer
+- MCH = Machinist
+- MND = Mind
+- MNK = Monk
+- MRD = Marauder
+- **MSQ = Main story quest**
+- NIN = Ninja
+- PGL = Pugilist
+- PIE = Piety
+- PLD = Paladin
+- ROG = Rogue
+- SCH = Scholar
+- SMN = Summoner
+- STR = Strength
+- THM = Thaumaturge
+- VIT = Vitality
+- WAR = Warrior
+- WHM = White Mage
+
+### Where do I earn my mount?
+- To earn a mount, you need to have completed the level 20 main story quest and joined a grand company.
+- You will be able to start a side quest called "My Little Chocobo" at the Grand Company HQ.
+- The Grand Company's Quartermaster will sell a Chocobo Issuance for 2,000 company seals.
+- Company seals can be earned by participating in FATEs, or by doing Grand Company Levequests.
+- At level 20 and 25, Grand Company Levequests are available from Eugene in Moraby Drydocks (Limsa Lominsa), Cedrepierre in Hawthorne Hut (Gridania) and Kikiri in Camp Drybone (Ul'dah).
+- This quest earns you a Company Chocobo, as well as the ability to use any other mounts.
+
 ### How do I maximise exp?
 - Quests will give you xp, you should pick them up when you find them
 - Dungeons give you a constant feed of xp, and can be a great way too.
@@ -21,15 +63,6 @@
 This icon indicates a Main Story Quest. The next quest will always continue from where the last one finished, but some may be locked to a level requirement.
 
 You can see where the next quest will be in your /journal or /recommended list of quests.
-
-### Where do I earn my mount?
-- To earn a mount, you need to have completed the level 20 main story quest and joined a grand company.
-- You will be able to start a side quest called "My Little Chocobo" at the Grand Company HQ.
-- The Grand Company's Quartermaster will sell a Chocobo Issuance for 2,000 company seals.
-- Company seals can be earned by participating in FATEs, or by doing Grand Company Levequests.
-- At level 20 and 25, Grand Company Levequests are available from Eugene in Moraby Drydocks (Limsa Lominsa), Cedrepierre in Hawthorne Hut (Gridania) and Kikiri in Camp Drybone (Ul'dah).
-- This quest earns you a Company Chocobo, as well as the ability to use any other mounts.
-
 ### How do I choose a guild to join?
 
 ### What important side quests should I be doing?
@@ -88,38 +121,6 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
  - Flash (MRD 08) + Provoke (MRD 22) for tanks, both useful taunts 
  - Invigorate (LNC 22) for melee dps instantly restores TP
  - Stoneskin (CNJ 34) adds a barrier which absorbs damage on a target
-
-### What does this acronym mean?
-- ACN = Arcanist
-- ARC = Archer
-- AST = Astrologian
-- BLM = Black Mage
-- BRD = Bard
-- CNJ = Conjurer
-- DEX = Dexterity
-- DPS = Damage per second, also used to refer to damage dealing classes (i.e. not tanks or healers)
-- DRG = Dragoon
-- DRK = Dark Knight
-- GLA = Gladiator
-- INT = Inteligence
-- LNC = Lancer
-- MCH = Machinist
-- MND = Mind
-- MNK = Monk
-- MRD = Marauder
-- MSQ = Main story quest
-- NIN = Ninja
-- PGL = Pugilist
-- PIE = Piety
-- PLD = Paladin
-- ROG = Rogue
-- SCH = Scholar
-- SMN = Summoner
-- STR = Strength
-- THM = Thaumaturge
-- VIT = Vitality
-- WAR = Warrior
-- WHM = White Mage
 
 ### What helpful keybinds are there? (PC)
 
