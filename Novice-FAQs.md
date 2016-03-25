@@ -6,6 +6,7 @@
 - +50% xp from rested bonus, earned by logging out in a sanctuary (town or city) with a moon symbol on the exp bar.
 - +10% xp: After joining a Free Company (aka Guild), you may get a +10% exp bonus from Company Action buffs, which last 24 hours.
 - +20% xp under level 25 ff you [invited or invite a friend](http://eu.finalfantasyxiv.com/lodestone/special/friend_recruit/) to play, earning you both the [Friendship Circlet](http://ffxiv.gamerescape.com/wiki/Friendship_Circlet).
+- +100% bonus under level 50 when leveling a second class. If the class is a lower level than another class you have, you will earn an xp bonus until it catches up. Above level 50 this still applies but the bonus is reduced to +50%.
 
 ### How do I earn money?
 
@@ -69,6 +70,9 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 - Astrologian
 
 ### What is level sync?
+
+### What can i do to be better at my job?
+- 
 
 ### What does this acronym mean?
 - MSQ = Main story quest
