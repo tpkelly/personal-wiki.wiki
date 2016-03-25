@@ -12,7 +12,7 @@
 - GC = Grand Company (Gridania's Twin Adders, Ul'dah's Immortal Flames and Limsa Lominsa's Maelstrom)
 - GLA = Gladiator
 - FC = Free Company (aka Player-run guilds)
-- INT = Inteligence
+- INT = Intelligence
 - LNC = Lancer
 - MCH = Machinist
 - MND = Mind
