@@ -34,6 +34,7 @@ You can see where the next quest will be in your /journal or /recommended list o
 
 ### What important side quests should I be doing?
 - TODO: the 3 dances, challange log, dye system, aesthetican, reteiner ventures, mateira sidequests
+
 ### What are all these crystals in towns and camps?
 
 ### Where do I unlock the XYZ job/class?
@@ -82,6 +83,9 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 ### What can i do to be better at my job?
 - As you level up, you earn Bonus attributes which you can spend. These are available on your character page.
 - In general, Tanks want Vitality, Melee wants Strength, Ranged physical attackers want Dexterity, Ranged magic attackers want Intelligence, Healers want Mind. However Ninjas and Rogues benefit more from Dexterity.
+- You can use some abilities from other classes you have leveled under the "Additional" section of "Actions & Traits". Important abilities include:
+ - Swiftcast (THM 26) for mages, allowing instant cast of the next spell.
+ - Flash (MRD08) + Provoke (MRD22) for tanks, both useful taunts 
 
 ### What does this acronym mean?
 - ACN = Arcanist
