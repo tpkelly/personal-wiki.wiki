@@ -41,7 +41,7 @@
 - This quest earns you a Company Chocobo, as well as the ability to use any other mounts.
 
 There is also a follow-up quest available from level 30 which allows you to summon your chocobo to fight with you in battle.
-- The quest is [My Fiesty Little Chocobo] and starts in Camp Tranquil.
+- The quest is [My Feisty Little Chocobo] and starts in Camp Tranquil.
 - As your chocobo ranks up, you will earn Skill Points which can be spent to teach your chocobo abilities to become either a Tank, DPS or Healer.
 - Your chocobo can rank up to level 20, but for each rank from rank 10 and above it will require the use of a [Thavnarian Onion](http://ffxiv.gamerescape.com/wiki/Thavnairian_Onion) to raise the rank cap each rank.
 - If you are a member of a free company with a house, you can stable your chocobo at the guild hall's Chocobo Stables in the garden (if they have one). This allows you to feed your chocobo [Krakka Roots](http://ffxiv.gamerescape.com/wiki/Krakka_Root) which grant 1% of the max xp for the rank. This also allows you to feed other chocobos and for others to feed yours. You cannot summon your chocobo to fight while it is stabled.
@@ -60,7 +60,12 @@ There is also a follow-up quest available from level 30 which allows you to summ
 - +20% xp if a mentor and new adventurer under level 20 are fighting together in a dungeon, FATE, guildhest or in the open world.
 - +100% bonus under level 50 when leveling a second class. If the class is a lower level than another class you have, you will earn an xp bonus until it catches up. Above level 50 this still applies but the bonus is reduced to +50%.
 
+### Should I level another character to be a different class?
+- FFXIV allows you to level all classes to max rank on a single character, and there are benefits to doing so. This should not stop you from creating alts on other worlds if you want to visit other friends.
+- To change class, simply change the weapon you have currently equipped to the weapon from that class. You have to have the new class unlocked before you are able to do so.
+
 ### Where do I unlock the XYZ job/class?
+After level 10, you will be able to accept quests from other guilds to unlock new classes.
 
 For classes (i.e. the base jobs) you unlock them from the guild in the main cities;
 - [Marauder](http://ffxiv.gamerescape.com/wiki/Marauder) (Limsa lominsa)
@@ -104,6 +109,7 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 - [Astrologian](http://ffxiv.gamerescape.com/wiki/Astrologian)
 
 ### What can i do to be better at my job?
+- First and foremost, do your class/job quests. These are found at your class' guild and will sometimes give you new abilities.
 - As you level up, you earn Bonus attributes which you can spend. These are available on your character page.
 - In general, Tanks want Vitality, Melee wants Strength, Ranged physical attackers want Dexterity, Ranged magic attackers want Intelligence, Healers want Mind. However Ninjas and Rogues benefit more from Dexterity.
 - You can use some abilities from other classes you have leveled under the "Additional" section of "Actions & Traits". Important abilities include:
@@ -129,6 +135,8 @@ You can see where the next quest will be in your /journal or /recommended list o
 ### What are all these crystals in towns and camps?
 
 ### What helpful keybinds are there? (PC)
+- C: Open character profile
+- P: Open abilities page
 
 ### How do I leave the channel?
 - You will automatically leave the channel if you lose your "new adventurer" status. This happens after 40 hours of play time, or can be removed manually. Be aware that removing the "new adventurer" status also removes the +20% xp bonus.
