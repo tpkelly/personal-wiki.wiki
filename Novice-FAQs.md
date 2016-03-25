@@ -2,12 +2,14 @@
 - Quests will give you xp, you should pick them up when you find them
 - Dungeons give you a constant feed of xp, and can be a great way too.
 - The hunting log can give massive xp bonuses for killing just a handful of enemies.
+- Killing monsters/mobs in quick succession earns an xp chain bonus, but the higher the chain the less time you have to kill the next monster.
 - FATEs appear periodically in zones outside of towns, and give an xp bonus for participating (even if you fail to complete it), which increases the more you participate. Your bonus depends on how much your party does, not just yourself so partying up can help.
 - +30% xp bonus under level 30 for completing the Hall of the novice and earning a [Brand-new Ring](http://ffxiv.gamerescape.com/wiki/Brand-new_Ring) at the end.
 - +3% xp for 30 minutes by eating food.
 - +50% xp from rested bonus, earned by logging out in a sanctuary (town or city) with a moon symbol on the exp bar.
 - +10% xp: After joining a Free Company (aka Guild), you may get a +10% exp bonus from Company Action buffs, which last 24 hours.
 - +20% xp under level 25 ff you [invited or invite a friend](http://eu.finalfantasyxiv.com/lodestone/special/friend_recruit/) to play, earning you both the [Friendship Circlet](http://ffxiv.gamerescape.com/wiki/Friendship_Circlet).
+- +20% xp if a mentor and new adventurer under level 20 are fighting together in a dungeon, FATE, guildhest or in the open world.
 - +100% bonus under level 50 when leveling a second class. If the class is a lower level than another class you have, you will earn an xp bonus until it catches up. Above level 50 this still applies but the bonus is reduced to +50%.
 
 ### How do I earn money?
@@ -71,10 +73,9 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 - [Machinist](http://ffxiv.gamerescape.com/wiki/Machinist)
 - [Astrologian](http://ffxiv.gamerescape.com/wiki/Astrologian)
 
-### What is level sync?
-
 ### What can i do to be better at my job?
-- 
+- As you level up, you earn Bonus attributes which you can spend. These are available on your character page.
+- In general, Tanks want Vitality, Melee wants Strength, Ranged physical attackers want Dexterity, Ranged magic attackers want Intelligence, Healers want Mind. However Ninjas and Rogues benefit more from Dexterity.
 
 ### What does this acronym mean?
 - ACN = Arcanist
@@ -83,23 +84,35 @@ There are also 3 Heavensward-only jobs which do not have a base class they build
 - BLM = Black Mage
 - BRD = Bard
 - CNJ = Conjurer
+- DEX = Dexterity
+- DPS = Damage per second, also used to refer to damage dealing classes (i.e. not tanks or healers)
 - DRG = Dragoon
 - DRK = Dark Knight
 - GLA = Gladiator
+- INT = Inteligence
 - LNC = Lancer
 - MCH = Machinist
+- MND = Mind
 - MNK = Monk
 - MRD = Marauder
 - MSQ = Main story quest
 - NIN = Ninja
 - PGL = Pugilist
+- PIE = Piety
 - PLD = Paladin
 - ROG = Rogue
 - SCH = Scholar
 - SMN = Summoner
+- STR = Strength
 - THM = Thaumaturge
+- VIT = Vitality
 - WAR = Warrior
 - WHM = White Mage
 
+### What helpful keybinds are there? (PC)
+
 ### How do I leave the channel?
-- You will automatically leave the channel if 
+- You will automatically leave the channel if you lose your "new adventurer" status. This happens after 40 hours of play time, or can be removed manually. Be aware that removing the "new adventurer" status also removes the +20% xp bonus.
+- /beginnerstatusoff removes the "new adventurer" status permanently/
+- Kicking from the channel does not work, this only removes you for 30 minutes and will add you back in the next time you change zone or log back in after the 30 minutes expires.
+- You can "mute" the channel in the log settings. Press the cog next to the chat window, select the chat tab in the "Log Filters", and uncheck the "Novice Network" then apply changes. This allows you to keep your xp bonus without having the chat box filled with messages
