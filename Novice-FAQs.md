@@ -23,11 +23,15 @@ This icon indicates a Main Story Quest. The next quest will always continue from
 You can see where the next quest will be in your /journal or /recommended list of quests.
 
 ### Where do I earn my mount?
+- To earn a mount, you need to have completed the level 20 main story quest and joined a grand company.
+- At the grand company headquarters, the Quartermaster will sell a Chocobo Issuance for 2,000 company seals.
+- Company seals can be earned by participating in FATEs, or by doing Grand Company Levequests.
+- At level 20 and 25, Grand Company Levequests are available from Eugene in Moraby Drydocks (Limsa Lominsa), Cedrepierre in Hawthorne Hut (Gridania) and Kikiri in Camp Drybone (Ul'dah)
 
 ### How do I choose a guild to join?
 
 ### What important side quests should I be doing?
-
+- TODO: the 3 dances, challange log, dye system, aesthetican, reteiner ventures, mateira sidequests
 ### What are all these crystals in towns and camps?
 
 ### Where do I unlock the XYZ job/class?
