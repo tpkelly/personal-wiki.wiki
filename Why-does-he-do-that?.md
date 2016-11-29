@@ -6,8 +6,8 @@
 ## Common Myths
 
 1. He was abused as a child
-* Can be a convenient excuse for sympathy, and in research has proven to often be faked
-* Even if true, childhood abuse has only a weak correlation on abusers, but can contribute to making an abusive man more violent and dangerous
+ * Can be a convenient excuse for sympathy, and in research has proven to often be faked
+ * Even if true, childhood abuse has only a weak correlation on abusers, but can contribute to making an abusive man more violent and dangerous
 1. His previous partner hurt him
 * Often used as a way of shifting blame
 * "If it's an excuse for mistreating you, it's a distortion"
