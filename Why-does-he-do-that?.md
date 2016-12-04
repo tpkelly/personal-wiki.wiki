@@ -57,3 +57,36 @@
  * Men of colour are important figures in the fight against abuse in America
 1. He abuses alcohol or drugs
  * Sobriety does not fix the abuse
+
+## The reality
+
+1. He is controlling
+* Freedoms are seen as a privilege which he is kind to grant, and his right to deny
+* Control can be of;
+ * Decisions and arguments
+ * Personal freedom (clothes, curfews, friends, etc.)
+ * Parenting (sees himself as an authority on how to best raise a child)
+ * **"Your problem is not that you lose control of yourself, it's that you _take_ control of your partner. In order to change, you don't need to _gain_ control over yourself, you need to _let go_ of control of her"**
+1. He feel entitled
+* His rights are much greater than his partners, and even more so than the children.
+* Rights include;
+ * Physical caretaking (dinner made for him, chores to be done, exhaustion from work exempts him from helping)
+ * Emotional caretaking (maintaining his mood, giving him attention)
+ * Sexual caretaking (keeping him sexually satisfied, or making him feel like he's a great lover)
+ * Deference (tastes and opinions are rules, not options)
+ * Freedom from accountability (he is above criticism, and should not be "nagged" or "provoked" with ideas he is not comfortable with, even if they are truths)
+ * **"He doesn't have a problem with _his_ anger, he has a problem with _your_ anger."**
+1. He twists things into their opposites
+* Often reverses aggression and self-defence, using his partner's self-defence as an excuse to take revenge many times over.
+* Allows him to avoid thinking seriously about what his partner is saying.
+1. He disrespects his partner and considers himself superior
+* Often involves objectification or depersonalisation; reducing a person to an inanimate object
+* Often uses insults such as "bitch", "whore", "cunt", and "fat".
+* By depersonalising his partner, the abuser protects themselves from empathy and guilt.
+* You do not abuse someone you respect, and you do not respect someone you abuse
+1. He confuses love and abuse
+* Instead of love, he is probably feeling
+ * The desire for you to devote your life to keeping him happy
+ * The desire to have sexual access
+ * The desire to impress others by having you be his partner
+ * The desire to possess and control you.
