@@ -86,7 +86,30 @@
  * You do not abuse someone you respect, and you do not respect someone you abuse
 1. He confuses love and abuse
  * Instead of love, he is probably feeling
-  ** The desire for you to devote your life to keeping him happy
-  ** The desire to have sexual access
-  ** The desire to impress others by having you be his partner
-  ** The desire to possess and control you.
+  * The desire for you to devote your life to keeping him happy
+  * The desire to have sexual access
+  * The desire to impress others by having you be his partner
+  * The desire to possess and control you.
+1. He is manipulative
+ * Manipulation is harder to recognise than physical or verbal violence, and can be hard to describe to someone else.
+ * Being a non-stop bully means the partner recognises it as abuse; the abuser will switch frequently between abuse and manipulation.
+  * Changing his moods abruptly and frequently (Difficult to read his real intentions)
+  * Denying the obcious about what he is doing or feeling (May include calling you irrational)
+  * Convincing you that _he_ wants you to do what is best for you (Turning selfishness into generosity - Especially subtle and can take a long time to realise)
+  * Getting you to feel sorry for him (You become reluctant to push your complaints)
+  * Getting you to blame yourself or other people for what he does
+  * Using confusion tactics in arguments (Changing the subject, insisting you feel/think something else, twisting your words)
+  * Lying or misleading you about his actions, desires or reasons
+  * Getting you and the people you care about turned against each other (lies about what you said to about them, spreading rumours about you)
+1. He strives to have a good public image
+ * "Your partner is so nice, you're lucky to be with him" - The contrast can be confusing and upsetting for a victim of abuse.
+ * The public image gives his partner reluctance to reach for support, and the community would support him if he were accused or arrested.
+ * The front helps the abuser feel good about himself.
+ * **The majority of women who say they are being abused are telling the truth.**
+1. He feels justified
+ * Abusers externalise responsibility for their actions, believing their partners make them behave in abusive ways.
+ * They make excuses, and feel entitled to make these excuses.
+ * Generally abusers are not psychopaths - They can answer for their actions in other environments, but not at home.
+1. Abusers deny and minimise their abuse
+ * By denying the obvious, the victim of abuse questions their own sanity
+ * Acts to close off discussion to avoid answering for his actions
