@@ -86,7 +86,7 @@
  * You do not abuse someone you respect, and you do not respect someone you abuse
 1. He confuses love and abuse
  * Instead of love, he is probably feeling
-  * The desire for you to devote your life to keeping him happy
-  * The desire to have sexual access
-  * The desire to impress others by having you be his partner
-  * The desire to possess and control you.
+  ** The desire for you to devote your life to keeping him happy
+  ** The desire to have sexual access
+  ** The desire to impress others by having you be his partner
+  ** The desire to possess and control you.
